@@ -1,0 +1,6 @@
+interface:
+  display_name: "Virality"
+  short_description: "Could this idea go viral? An honest score, what helps, what hurts and what to change."
+  default_prompt: "Use Virality: run the mechanism check, score the 12 factors, and tell me the band, confidence, top changes and the prediction caveat."
+policy:
+  allow_implicit_invocation: true

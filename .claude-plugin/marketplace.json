@@ -1,0 +1,15 @@
+{
+  "name": "virality",
+  "description": "Free skills by Hyder",
+  "owner": {
+    "name": "Hyder",
+    "url": "https://github.com/HYDERMAA"
+  },
+  "plugins": [
+    {
+      "name": "virality",
+      "source": "./",
+      "description": "Could this idea go viral? An honest score, what helps, what hurts and what to change."
+    }
+  ]
+}

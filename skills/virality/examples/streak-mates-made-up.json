@@ -1,0 +1,87 @@
+{
+  "name": "Streak Mates (made-up example)",
+  "kind": "product",
+  "note": "Made-up numbers to show how early signals change the reading. Not a real product.",
+  "mechanism": {
+    "reason_to_share": "Habits only count when a friend confirms them, so you need a friend on the app",
+    "share_moment": "Each evening when your friend's confirmation request arrives",
+    "sharer_payoff": "Visible streaks and a shared win with a friend"
+  },
+  "scores": {
+    "built_in_sharing": {
+      "score": 4,
+      "evidence": "tested",
+      "why": "Pilot users invited a friend in order to start"
+    },
+    "sharer_payoff": {
+      "score": 3,
+      "evidence": "anecdotal",
+      "why": "Some pilot users posted streak cards"
+    },
+    "practical_value": {
+      "score": 3,
+      "evidence": "anecdotal",
+      "why": "People say accountability helps"
+    },
+    "emotion_arousal": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "Satisfying, not exciting"
+    },
+    "triggers": {
+      "score": 4,
+      "evidence": "tested",
+      "why": "Daily confirmation request"
+    },
+    "public_observability": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "Streak cards exist but few post them"
+    },
+    "novelty": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "Many habit apps already exist"
+    },
+    "simplicity": {
+      "score": 4,
+      "evidence": "anecdotal",
+      "why": "Testers explained it in a sentence"
+    },
+    "story_demo": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "No strong demo yet"
+    },
+    "low_friction": {
+      "score": 4,
+      "evidence": "tested",
+      "why": "Free, sign in with a phone number, first habit in under a minute"
+    },
+    "timing_momentum": {
+      "score": 3,
+      "evidence": "assumed",
+      "why": "January resolution season ahead"
+    },
+    "broadcast_access": {
+      "score": 1,
+      "evidence": "assumed",
+      "why": "No press or creator contacts yet"
+    }
+  },
+  "early_signals": {
+    "invites_per_user": 2.5,
+    "invite_conversion": 0.3,
+    "cycle_time_days": 3,
+    "seed_users": 200,
+    "horizon_days": 30,
+    "weekly_counts": [
+      40,
+      52,
+      61,
+      70,
+      84
+    ],
+    "communities_reached": 2
+  }
+}

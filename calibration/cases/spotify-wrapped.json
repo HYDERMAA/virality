@@ -1,0 +1,26 @@
+{
+  "name": "Spotify Wrapped (2016 onwards)",
+  "kind": "content",
+  "outcome": "hit",
+  "source": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "Ready-made story cards about your own taste",
+    "share_moment": "Annual drop in early December when everyone posts at once",
+    "sharer_payoff": "Signals identity and taste"
+  },
+  "scores": {
+    "built_in_sharing": 3,
+    "sharer_payoff": 5,
+    "practical_value": 1,
+    "emotion_arousal": 4,
+    "triggers": 3,
+    "public_observability": 5,
+    "novelty": 3,
+    "simplicity": 5,
+    "story_demo": 4,
+    "low_friction": 5,
+    "timing_momentum": 4,
+    "broadcast_access": 4
+  }
+}

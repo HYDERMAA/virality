@@ -1,0 +1,32 @@
+{
+  "name": "Your idea",
+  "kind": "product",
+  "mechanism": {
+    "reason_to_share": "",
+    "share_moment": "",
+    "sharer_payoff": ""
+  },
+  "scores": {
+    "built_in_sharing": {"score": 0, "evidence": "assumed", "why": ""},
+    "sharer_payoff": {"score": 0, "evidence": "assumed", "why": ""},
+    "practical_value": {"score": 0, "evidence": "assumed", "why": ""},
+    "emotion_arousal": {"score": 0, "evidence": "assumed", "why": ""},
+    "triggers": {"score": 0, "evidence": "assumed", "why": ""},
+    "public_observability": {"score": 0, "evidence": "assumed", "why": ""},
+    "novelty": {"score": 0, "evidence": "assumed", "why": ""},
+    "simplicity": {"score": 0, "evidence": "assumed", "why": ""},
+    "story_demo": {"score": 0, "evidence": "assumed", "why": ""},
+    "low_friction": {"score": 0, "evidence": "assumed", "why": ""},
+    "timing_momentum": {"score": 0, "evidence": "assumed", "why": ""},
+    "broadcast_access": {"score": 0, "evidence": "assumed", "why": ""}
+  },
+  "early_signals": {
+    "invites_per_user": null,
+    "invite_conversion": null,
+    "cycle_time_days": null,
+    "seed_users": null,
+    "horizon_days": null,
+    "weekly_counts": [],
+    "communities_reached": null
+  }
+}

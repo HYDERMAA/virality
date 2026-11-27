@@ -1,0 +1,21 @@
+{
+  "name": "virality",
+  "description": "Could this idea go viral? An evidence-backed score band with confidence, a sharing-mechanism check, K-factor maths, the factors helping and hurting, the changes that would raise it most, and the honest limits of prediction.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hyder",
+    "url": "https://github.com/HYDERMAA"
+  },
+  "homepage": "https://github.com/HYDERMAA/virality",
+  "repository": "https://github.com/HYDERMAA/virality",
+  "license": "MIT",
+  "keywords": [
+    "virality",
+    "viral-marketing",
+    "growth",
+    "k-factor",
+    "word-of-mouth",
+    "claude-code",
+    "agent-skills"
+  ]
+}

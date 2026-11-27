@@ -1,0 +1,26 @@
+{
+  "name": "Wordle (2021)",
+  "kind": "product",
+  "outcome": "hit",
+  "source": "https://en.wikipedia.org/wiki/Wordle",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "Players post their coloured grid without spoilers",
+    "share_moment": "Once a day, after finishing the puzzle",
+    "sharer_payoff": "Shows off skill and streaks; everyone is on the same puzzle"
+  },
+  "scores": {
+    "built_in_sharing": 3,
+    "sharer_payoff": 5,
+    "practical_value": 1,
+    "emotion_arousal": 3,
+    "triggers": 5,
+    "public_observability": 5,
+    "novelty": 3,
+    "simplicity": 5,
+    "story_demo": 3,
+    "low_friction": 5,
+    "timing_momentum": 3,
+    "broadcast_access": 4
+  }
+}

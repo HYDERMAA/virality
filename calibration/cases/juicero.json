@@ -1,0 +1,26 @@
+{
+  "name": "Juicero (2016)",
+  "kind": "product",
+  "outcome": "flop",
+  "source": "https://en.wikipedia.org/wiki/Juicero",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "",
+    "share_moment": "Daily juice routine",
+    "sharer_payoff": ""
+  },
+  "scores": {
+    "built_in_sharing": 1,
+    "sharer_payoff": 2,
+    "practical_value": 1,
+    "emotion_arousal": 2,
+    "triggers": 3,
+    "public_observability": 2,
+    "novelty": 3,
+    "simplicity": 3,
+    "story_demo": 2,
+    "low_friction": 0,
+    "timing_momentum": 2,
+    "broadcast_access": 3
+  }
+}

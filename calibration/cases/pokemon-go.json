@@ -1,0 +1,26 @@
+{
+  "name": "Pokemon Go (2016)",
+  "kind": "product",
+  "outcome": "hit",
+  "source": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "Playing happens in public places with other players",
+    "share_moment": "Seeing players and lures in the street",
+    "sharer_payoff": "Catches, rare finds and nostalgia to show off"
+  },
+  "scores": {
+    "built_in_sharing": 3,
+    "sharer_payoff": 4,
+    "practical_value": 1,
+    "emotion_arousal": 5,
+    "triggers": 4,
+    "public_observability": 5,
+    "novelty": 5,
+    "simplicity": 4,
+    "story_demo": 4,
+    "low_friction": 4,
+    "timing_momentum": 4,
+    "broadcast_access": 5
+  }
+}

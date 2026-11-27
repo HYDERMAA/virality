@@ -1,0 +1,26 @@
+{
+  "name": "Quibi (2020)",
+  "kind": "product",
+  "outcome": "flop",
+  "source": "https://en.wikipedia.org/wiki/Quibi",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "",
+    "share_moment": "",
+    "sharer_payoff": ""
+  },
+  "scores": {
+    "built_in_sharing": 1,
+    "sharer_payoff": 1,
+    "practical_value": 1,
+    "emotion_arousal": 2,
+    "triggers": 2,
+    "public_observability": 1,
+    "novelty": 2,
+    "simplicity": 3,
+    "story_demo": 2,
+    "low_friction": 2,
+    "timing_momentum": 1,
+    "broadcast_access": 4
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Dropbox referral programme (2008 to 2010)",
+  "kind": "product",
+  "outcome": "hit",
+  "source": "https://en.wikipedia.org/wiki/Dropbox",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "Shared folders need the other person on Dropbox; referrals give both sides extra space",
+    "share_moment": "Sharing a folder or file with someone",
+    "sharer_payoff": "Both people get free storage"
+  },
+  "scores": {
+    "built_in_sharing": 5,
+    "sharer_payoff": 3,
+    "practical_value": 5,
+    "emotion_arousal": 2,
+    "triggers": 4,
+    "public_observability": 3,
+    "novelty": 3,
+    "simplicity": 5,
+    "story_demo": 4,
+    "low_friction": 4,
+    "timing_momentum": 4,
+    "broadcast_access": 4
+  }
+}

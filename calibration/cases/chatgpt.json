@@ -1,0 +1,26 @@
+{
+  "name": "ChatGPT launch (2022)",
+  "kind": "product",
+  "outcome": "hit",
+  "source": "https://en.wikipedia.org/wiki/ChatGPT",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "Answers are striking enough to screenshot",
+    "share_moment": "Any surprising answer during daily use",
+    "sharer_payoff": "Sharer looks early and clever"
+  },
+  "scores": {
+    "built_in_sharing": 2,
+    "sharer_payoff": 4,
+    "practical_value": 5,
+    "emotion_arousal": 5,
+    "triggers": 4,
+    "public_observability": 4,
+    "novelty": 5,
+    "simplicity": 5,
+    "story_demo": 5,
+    "low_friction": 5,
+    "timing_momentum": 5,
+    "broadcast_access": 5
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Google+ (2011)",
+  "kind": "product",
+  "outcome": "flop",
+  "source": "https://en.wikipedia.org/wiki/Google%2B",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "Invite friends into circles",
+    "share_moment": "",
+    "sharer_payoff": ""
+  },
+  "scores": {
+    "built_in_sharing": 3,
+    "sharer_payoff": 2,
+    "practical_value": 2,
+    "emotion_arousal": 1,
+    "triggers": 2,
+    "public_observability": 2,
+    "novelty": 2,
+    "simplicity": 2,
+    "story_demo": 2,
+    "low_friction": 4,
+    "timing_momentum": 1,
+    "broadcast_access": 5
+  }
+}

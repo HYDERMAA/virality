@@ -1,0 +1,72 @@
+{
+  "name": "Quibi (April 2020)",
+  "kind": "product",
+  "note": "Illustration scored by hand with hindsight, as of launch. Not a blind prediction.",
+  "mechanism": {
+    "reason_to_share": "",
+    "share_moment": "",
+    "sharer_payoff": ""
+  },
+  "scores": {
+    "built_in_sharing": {
+      "score": 1,
+      "evidence": "assumed",
+      "why": "Screenshots were blocked at launch, so clips could not be shared"
+    },
+    "sharer_payoff": {
+      "score": 1,
+      "evidence": "assumed",
+      "why": "Nothing to show off; no shareable moments"
+    },
+    "practical_value": {
+      "score": 1,
+      "evidence": "assumed",
+      "why": "Another paid streaming service"
+    },
+    "emotion_arousal": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "Polished but forgettable shows"
+    },
+    "triggers": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "Built for commutes, which stopped in lockdown"
+    },
+    "public_observability": {
+      "score": 1,
+      "evidence": "assumed",
+      "why": "Phone-only viewing, invisible to others"
+    },
+    "novelty": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "Turnstyle portrait or landscape switching; small novelty"
+    },
+    "simplicity": {
+      "score": 3,
+      "evidence": "assumed",
+      "why": "Short shows on your phone: easy to say, not compelling"
+    },
+    "story_demo": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "No story people retold, except the shutdown"
+    },
+    "low_friction": {
+      "score": 2,
+      "evidence": "assumed",
+      "why": "Free trial, then a monthly fee; phone only at first"
+    },
+    "timing_momentum": {
+      "score": 1,
+      "evidence": "assumed",
+      "why": "Launched into lockdown, against TikTok and YouTube for free"
+    },
+    "broadcast_access": {
+      "score": 4,
+      "evidence": "assumed",
+      "why": "Huge ad spend, star names and Super Bowl advert"
+    }
+  }
+}

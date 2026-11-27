@@ -1,0 +1,72 @@
+{
+  "name": "Wordle (late 2021)",
+  "kind": "product",
+  "note": "Illustration scored by hand with hindsight, as of launch. Not a blind prediction.",
+  "mechanism": {
+    "reason_to_share": "Players post a spoiler-free coloured grid of their attempt",
+    "share_moment": "Once a day, straight after finishing the puzzle",
+    "sharer_payoff": "Shows skill and streaks, and everyone is on the same puzzle so it starts conversations"
+  },
+  "scores": {
+    "built_in_sharing": {
+      "score": 3,
+      "evidence": "assumed",
+      "why": "Share button produces the emoji grid; the game itself is single-player"
+    },
+    "sharer_payoff": {
+      "score": 5,
+      "evidence": "assumed",
+      "why": "Grid shows off skill without spoilers; a shared daily challenge"
+    },
+    "practical_value": {
+      "score": 1,
+      "evidence": "assumed",
+      "why": "Pure entertainment"
+    },
+    "emotion_arousal": {
+      "score": 3,
+      "evidence": "assumed",
+      "why": "Mild tension and satisfaction, not awe"
+    },
+    "triggers": {
+      "score": 5,
+      "evidence": "assumed",
+      "why": "One puzzle a day, same time for everyone"
+    },
+    "public_observability": {
+      "score": 5,
+      "evidence": "assumed",
+      "why": "Grids flooded timelines and group chats"
+    },
+    "novelty": {
+      "score": 3,
+      "evidence": "assumed",
+      "why": "Word games are old; the one-a-day format and grid were new"
+    },
+    "simplicity": {
+      "score": 5,
+      "evidence": "assumed",
+      "why": "Guess a five-letter word in six tries"
+    },
+    "story_demo": {
+      "score": 3,
+      "evidence": "assumed",
+      "why": "The creator built it for his partner, a story the press loved"
+    },
+    "low_friction": {
+      "score": 5,
+      "evidence": "assumed",
+      "why": "Free, no app, no account, no ads"
+    },
+    "timing_momentum": {
+      "score": 3,
+      "evidence": "assumed",
+      "why": "Lockdown-era appetite for small shared rituals"
+    },
+    "broadcast_access": {
+      "score": 4,
+      "evidence": "assumed",
+      "why": "New York Times coverage in January 2022, then everywhere"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# release build (attach dist/virality.zip to a GitHub release instead)
+dist/
+# secrets
+.env
+.env.*
+# clutter
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/

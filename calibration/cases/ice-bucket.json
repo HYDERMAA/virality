@@ -1,0 +1,26 @@
+{
+  "name": "ALS Ice Bucket Challenge (2014)",
+  "kind": "content",
+  "outcome": "hit",
+  "source": "https://en.wikipedia.org/wiki/Ice_Bucket_Challenge",
+  "note": "Illustration scored by hand with hindsight. Not a blind test.",
+  "mechanism": {
+    "reason_to_share": "Each video nominates three named friends",
+    "share_moment": "Being nominated, with a 24-hour deadline",
+    "sharer_payoff": "Looks generous, brave and funny; celebrities joined"
+  },
+  "scores": {
+    "built_in_sharing": 5,
+    "sharer_payoff": 5,
+    "practical_value": 2,
+    "emotion_arousal": 4,
+    "triggers": 3,
+    "public_observability": 5,
+    "novelty": 4,
+    "simplicity": 5,
+    "story_demo": 4,
+    "low_friction": 4,
+    "timing_momentum": 3,
+    "broadcast_access": 5
+  }
+}

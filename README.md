@@ -145,6 +145,10 @@ reason to pass on scores well on a plain checklist and still does not spread.
 **Will it help me make outrage bait?** No. Outrage does spread, but mostly within its own tribe,
 and the skill will not help design deception or fake engagement.
 
+## Support this skill
+
+Virality is free and stays free under the MIT licence. If it saves you time and you want to back its development (or grab a packaged zip ready for Claude.ai), you can pick up the [Virality Supporter Pack (£15)](https://payhip.com/b/4AZtM).
+
 ## Licence
 
 MIT. Made by [Hyder](https://github.com/HYDERMAA). Also by Hyder:
